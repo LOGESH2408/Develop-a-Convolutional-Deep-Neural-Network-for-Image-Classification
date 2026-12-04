@@ -207,8 +207,6 @@ def predict_image(model, image_index, dataset):
 
 # Example Prediction
 predict_image(model, image_index=80, dataset=test_dataset)
-
-
 ```
 
 ### OUTPUT
